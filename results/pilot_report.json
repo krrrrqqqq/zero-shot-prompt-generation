@@ -1,0 +1,80 @@
+{
+ "env": {
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "time_utc": "2026-12-09T08:42:54Z",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "cuda": true,
+  "gpu": "Tesla T4",
+  "generator": "Qwen/Qwen2.5-1.5B-Instruct",
+  "generator_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "target": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "target_revision": "31b70e2e869a7173562077fd711b654946d38674"
+ },
+ "tasks": {
+  "boolean_expressions": {
+   "manual_acc_pilot": 0.6,
+   "format_valid_pilot": 1.0,
+   "parser_disagreements": [],
+   "seconds_per_target_call": 0.12366275787353516,
+   "seconds_per_generator_call": 1.494474172592163,
+   "example_zero_shot_instruction": "Generate the truth value of the boolean expression given as input along with \"and\" between True/False results for each operator in the order of not, and, or.",
+   "leakage_detected": false,
+   "outputs": [
+    "False",
+    "False",
+    "True",
+    "True",
+    "True",
+    "False",
+    "True",
+    "True",
+    "False",
+    "False"
+   ]
+  },
+  "navigate": {
+   "manual_acc_pilot": 0.8,
+   "format_valid_pilot": 1.0,
+   "parser_disagreements": [],
+   "seconds_per_target_call": 0.03548622131347656,
+   "seconds_per_generator_call": 0.8978993892669678,
+   "example_zero_shot_instruction": "Determine if the sequence of movements brings you back to the origin given a series of directions.",
+   "leakage_detected": false,
+   "outputs": [
+    "No",
+    "No",
+    "No",
+    "No",
+    "No",
+    "No",
+    "No",
+    "No",
+    "No",
+    "No"
+   ]
+  },
+  "object_counting": {
+   "manual_acc_pilot": 0.2,
+   "format_valid_pilot": 1.0,
+   "parser_disagreements": [],
+   "seconds_per_target_call": 0.033467650413513184,
+   "seconds_per_generator_call": 2.3194684982299805,
+   "example_zero_shot_instruction": "Given a list of items along with their quantities (e.g., \"2 socks\"), determine the total count for each specified category (e.g., Fruits: 0, Animals: 0, Vegetables: 3). Answer in numerical format without any additional details.",
+   "leakage_detected": false,
+   "outputs": [
+    "10",
+    "10",
+    "10",
+    "2",
+    "10",
+    "12",
+    "10",
+    "10",
+    "3",
+    "10"
+   ]
+  }
+ }
+}

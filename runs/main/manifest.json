@@ -1,0 +1,124 @@
+{
+ "bbh": {
+  "boolean_expressions": {
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/bbh/boolean_expressions.json",
+   "sha256": "ea6c754ec005e2d3f2d085d349a740f593b5764f32ea4638ffed4cfc0061b12a",
+   "n_items": 250,
+   "families_all": {
+    "ops<=3": 117,
+    "ops>3": 133
+   },
+   "families_dev": {
+    "ops<=3": 19,
+    "ops>3": 21
+   },
+   "families_test": {
+    "ops<=3": 46,
+    "ops>3": 54
+   },
+   "labels_dev": {
+    "False": 18,
+    "True": 22
+   },
+   "labels_test": {
+    "False": 46,
+    "True": 54
+   },
+   "retrieved_utc": "2026-12-08T14:21:08Z"
+  },
+  "navigate": {
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/bbh/navigate.json",
+   "sha256": "b7944dfd3c81da5c4815bd75b00d6fa3c64140823498e78ed496f4c3d36f7f0d",
+   "n_items": 250,
+   "families_all": {
+    "always_forward": 122,
+    "with_turns": 128
+   },
+   "families_dev": {
+    "always_forward": 20,
+    "with_turns": 20
+   },
+   "families_test": {
+    "always_forward": 49,
+    "with_turns": 51
+   },
+   "labels_dev": {
+    "No": 23,
+    "Yes": 17
+   },
+   "labels_test": {
+    "No": 58,
+    "Yes": 42
+   },
+   "retrieved_utc": "2026-12-08T14:21:08Z"
+  },
+  "object_counting": {
+   "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/bbh/object_counting.json",
+   "sha256": "8acef14dbbdd40d2326ef7755750b6b5fe919fef06276af1bab3f1c297f022ff",
+   "n_items": 250,
+   "families_all": {
+    "animals": 43,
+    "fruits": 48,
+    "musical instruments": 46,
+    "objects": 56,
+    "vegetables": 57
+   },
+   "families_dev": {
+    "animals": 7,
+    "fruits": 9,
+    "musical instruments": 8,
+    "objects": 8,
+    "vegetables": 8
+   },
+   "families_test": {
+    "animals": 20,
+    "fruits": 19,
+    "musical instruments": 17,
+    "objects": 21,
+    "vegetables": 23
+   },
+   "labels_dev": {
+    "10": 3,
+    "11": 5,
+    "12": 2,
+    "13": 1,
+    "14": 2,
+    "2": 3,
+    "3": 3,
+    "4": 3,
+    "5": 3,
+    "6": 3,
+    "7": 4,
+    "8": 4,
+    "9": 4
+   },
+   "labels_test": {
+    "10": 7,
+    "11": 8,
+    "12": 6,
+    "13": 4,
+    "14": 5,
+    "15": 2,
+    "16": 2,
+    "17": 1,
+    "18": 1,
+    "2": 8,
+    "3": 11,
+    "4": 6,
+    "5": 7,
+    "6": 6,
+    "7": 7,
+    "8": 10,
+    "9": 9
+   },
+   "retrieved_utc": "2026-12-08T14:21:08Z"
+  }
+ },
+ "sealed_test_sha256": "e7358a748ec58e0e93054f621bac359b9ed88cb180c601e88d67b0a7e8a16df2",
+ "manual_prompts": {
+  "boolean_expressions": "Evaluate the Boolean expression. Apply 'not' first, then 'and', then 'or', and respect parentheses. Reply with only True or False.",
+  "navigate": "Track your position on a grid while following the instructions in order, keeping track of which way you are facing. If you end where you started, answer Yes; otherwise answer No. Reply with only Yes or No.",
+  "object_counting": "Read the list, keep only the items that belong to the category asked about, and add up their quantities (an item without a number counts as one). Reply with only the final number in digits."
+ },
+ "manual_prompts_sha256": "25f052e6175c16b50514d27cd13a293acb32e952b1e7bde9c57cbf5d36a48e95"
+}

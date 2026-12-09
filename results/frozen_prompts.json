@@ -1,0 +1,315 @@
+{
+ "env": {
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "time_utc": "2026-12-09T08:43:38Z",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "cuda": true,
+  "gpu": "Tesla T4",
+  "generator": "Qwen/Qwen2.5-1.5B-Instruct",
+  "generator_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "target": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "target_revision": "31b70e2e869a7173562077fd711b654946d38674"
+ },
+ "choices": {
+  "boolean_expressions|0": {
+   "manual": {
+    "instruction": "Evaluate the Boolean expression. Apply 'not' first, then 'and', then 'or', and respect parentheses. Reply with only True or False."
+   },
+   "zero_shot": {
+    "idx": 0,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Translate each Boolean expression into its corresponding truth value (True or False) based on whether it evaluates to true or false when evaluated in Python using the `eval` function.",
+    "dev_acc": 0.6,
+    "dev_acc_strict": 0.475,
+    "dev_format_valid": 0.825
+   },
+   "random": {
+    "idx": 5,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Generate the truth value of a given Boolean expression consisting of True, False, NOT, AND, OR, and Parentheses based on the provided input string.",
+    "dev_acc": 0.625,
+    "dev_acc_strict": 0.625,
+    "dev_format_valid": 1.0
+   },
+   "adaptive": {
+    "idx": 5,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Generate the truth value of a given Boolean expression consisting of True, False, NOT, AND, OR, and Parentheses based on the provided input string.",
+    "dev_acc": 0.625,
+    "dev_acc_strict": 0.625,
+    "dev_format_valid": 1.0
+   },
+   "wall_seconds": 66.48884177207947
+  },
+  "navigate|0": {
+   "manual": {
+    "instruction": "Track your position on a grid while following the instructions in order, keeping track of which way you are facing. If you end where you started, answer Yes; otherwise answer No. Reply with only Yes or No."
+   },
+   "zero_shot": {
+    "idx": 0,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Translate each movement instruction into coordinates on a 2D grid (positive moves forward or right, negative backward or left). Start at the origin (0,0) facing north. Check if after executing all movements, your position matches exactly back to the starting coordinates. If it does, say \"Yes\". Otherwise, say \"No\".",
+    "dev_acc": 0.6,
+    "dev_acc_strict": 0.6,
+    "dev_format_valid": 1.0
+   },
+   "random": {
+    "idx": 10,
+    "origin": "random",
+    "round": 0,
+    "instruction": "Analyze each direction given in steps and determine if any turn sequence brings the agent back to its initial position after completing all movements.",
+    "dev_acc": 0.725,
+    "dev_acc_strict": 0.725,
+    "dev_format_valid": 1.0
+   },
+   "adaptive": {
+    "idx": 7,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Determine if given movement instructions can return to the starting point by simulating the sequence on graph paper or in two-dimensional space.",
+    "dev_acc": 0.65,
+    "dev_acc_strict": 0.65,
+    "dev_format_valid": 1.0
+   },
+   "wall_seconds": 56.308555603027344
+  },
+  "object_counting|0": {
+   "manual": {
+    "instruction": "Read the list, keep only the items that belong to the category asked about, and add up their quantities (an item without a number counts as one). Reply with only the final number in digits."
+   },
+   "zero_shot": {
+    "idx": 0,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Given a list of items including quantities, count how many items fall into a specified category.",
+    "dev_acc": 0.225,
+    "dev_acc_strict": 0.0,
+    "dev_format_valid": 0.0
+   },
+   "random": {
+    "idx": 5,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Generate the total number of items in the specified category from the provided list of items.",
+    "dev_acc": 0.325,
+    "dev_acc_strict": 0.0,
+    "dev_format_valid": 0.0
+   },
+   "adaptive": {
+    "idx": 5,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Generate the total number of items in the specified category from the provided list of items.",
+    "dev_acc": 0.325,
+    "dev_acc_strict": 0.0,
+    "dev_format_valid": 0.0
+   },
+   "wall_seconds": 73.93033242225647
+  },
+  "boolean_expressions|1": {
+   "manual": {
+    "instruction": "Evaluate the Boolean expression. Apply 'not' first, then 'and', then 'or', and respect parentheses. Reply with only True or False."
+   },
+   "zero_shot": {
+    "idx": 0,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Create a boolean expression using True and False as operands and any combination of logical operations (not, and, or). Evaluate if the resulting expression evaluates to True or False.",
+    "dev_acc": 0.425,
+    "dev_acc_strict": 0.0,
+    "dev_format_valid": 0.0
+   },
+   "random": {
+    "idx": 10,
+    "origin": "random",
+    "round": 0,
+    "instruction": "Generate the boolean result of the given Boolean expression when evaluated as True or False.",
+    "dev_acc": 0.725,
+    "dev_acc_strict": 0.725,
+    "dev_format_valid": 1.0
+   },
+   "adaptive": {
+    "idx": 4,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Given a Boolean expression in the format \"True XFalse\", where X can be 'not', 'and', 'or', return its evaluated result as either True or False.",
+    "dev_acc": 0.65,
+    "dev_acc_strict": 0.65,
+    "dev_format_valid": 1.0
+   },
+   "wall_seconds": 62.983826875686646
+  },
+  "navigate|1": {
+   "manual": {
+    "instruction": "Track your position on a grid while following the instructions in order, keeping track of which way you are facing. If you end where you started, answer Yes; otherwise answer No. Reply with only Yes or No."
+   },
+   "zero_shot": {
+    "idx": 0,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Given a sequence of movement commands as input, determine if performing these moves results in returning to the starting position.",
+    "dev_acc": 0.45,
+    "dev_acc_strict": 0.45,
+    "dev_format_valid": 1.0
+   },
+   "random": {
+    "idx": 1,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Determine if a series of movement instructions (forward/backward, left/right, clockwise/anticlockwise) brings you back to the original position.",
+    "dev_acc": 0.6,
+    "dev_acc_strict": 0.6,
+    "dev_format_valid": 1.0
+   },
+   "adaptive": {
+    "idx": 1,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Determine if a series of movement instructions (forward/backward, left/right, clockwise/anticlockwise) brings you back to the original position.",
+    "dev_acc": 0.6,
+    "dev_acc_strict": 0.6,
+    "dev_format_valid": 1.0
+   },
+   "wall_seconds": 46.58776617050171
+  },
+  "object_counting|1": {
+   "manual": {
+    "instruction": "Read the list, keep only the items that belong to the category asked about, and add up their quantities (an item without a number counts as one). Reply with only the final number in digits."
+   },
+   "zero_shot": {
+    "idx": 0,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Given a list of items with quantities, count the total number of items in each specified category.",
+    "dev_acc": 0.2,
+    "dev_acc_strict": 0.0,
+    "dev_format_valid": 0.0
+   },
+   "random": {
+    "idx": 9,
+    "origin": "random",
+    "round": 0,
+    "instruction": "Identify the total number of items in each specified category listed under \"Items\" column; sum them up.",
+    "dev_acc": 0.25,
+    "dev_acc_strict": 0.0,
+    "dev_format_valid": 0.0
+   },
+   "adaptive": {
+    "idx": 6,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Identify each item mentioned in the list. Count the number of times each type appears across all items, then provide a single integer representing the total count of items from the specified category.",
+    "dev_acc": 0.225,
+    "dev_acc_strict": 0.0,
+    "dev_format_valid": 0.0
+   },
+   "wall_seconds": 71.7069501876831
+  },
+  "boolean_expressions|2": {
+   "manual": {
+    "instruction": "Evaluate the Boolean expression. Apply 'not' first, then 'and', then 'or', and respect parentheses. Reply with only True or False."
+   },
+   "zero_shot": {
+    "idx": 0,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Create a Boolean expression using True and False, along with NOT, AND, OR, and parentheses, and determine its truth value.",
+    "dev_acc": 0.425,
+    "dev_acc_strict": 0.0,
+    "dev_format_valid": 0.0
+   },
+   "random": {
+    "idx": 8,
+    "origin": "random",
+    "round": 0,
+    "instruction": "Create a Boolean expression using the operators not, and, or, and parentheses, based on the given instructions, which evaluate to either True or False.",
+    "dev_acc": 0.6,
+    "dev_acc_strict": 0.275,
+    "dev_format_valid": 0.525
+   },
+   "adaptive": {
+    "idx": 8,
+    "origin": "adaptive",
+    "round": 1,
+    "instruction": "Given a Boolean expression made up of the operands True and False, the operator not, and additional binary operations of and and or, along with parentheses, create the expression, evaluate it to determine if it evaluates to True or False, and provide the result without any extra explanations.",
+    "dev_acc": 0.6,
+    "dev_acc_strict": 0.55,
+    "dev_format_valid": 0.9
+   },
+   "wall_seconds": 67.81727027893066
+  },
+  "navigate|2": {
+   "manual": {
+    "instruction": "Track your position on a grid while following the instructions in order, keeping track of which way you are facing. If you end where you started, answer Yes; otherwise answer No. Reply with only Yes or No."
+   },
+   "zero_shot": {
+    "idx": 0,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Determine if the sequence of movements will return the robot to its original position after executing all given steps. Yes/No.",
+    "dev_acc": 0.675,
+    "dev_acc_strict": 0.675,
+    "dev_format_valid": 1.0
+   },
+   "random": {
+    "idx": 0,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Determine if the sequence of movements will return the robot to its original position after executing all given steps. Yes/No.",
+    "dev_acc": 0.675,
+    "dev_acc_strict": 0.675,
+    "dev_format_valid": 1.0
+   },
+   "adaptive": {
+    "idx": 0,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Determine if the sequence of movements will return the robot to its original position after executing all given steps. Yes/No.",
+    "dev_acc": 0.675,
+    "dev_acc_strict": 0.675,
+    "dev_format_valid": 1.0
+   },
+   "wall_seconds": 49.04307675361633
+  },
+  "object_counting|2": {
+   "manual": {
+    "instruction": "Read the list, keep only the items that belong to the category asked about, and add up their quantities (an item without a number counts as one). Reply with only the final number in digits."
+   },
+   "zero_shot": {
+    "idx": 0,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Given a list of items including their quantities, determine how many items of a specified category exist in total.",
+    "dev_acc": 0.2,
+    "dev_acc_strict": 0.0,
+    "dev_format_valid": 0.0
+   },
+   "random": {
+    "idx": 3,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Given a list of items along with their quantity, determine how many items belong to a specific category from the provided list.",
+    "dev_acc": 0.275,
+    "dev_acc_strict": 0.0,
+    "dev_format_valid": 0.0
+   },
+   "adaptive": {
+    "idx": 3,
+    "origin": "pool",
+    "round": 0,
+    "instruction": "Given a list of items along with their quantity, determine how many items belong to a specific category from the provided list.",
+    "dev_acc": 0.275,
+    "dev_acc_strict": 0.0,
+    "dev_format_valid": 0.0
+   },
+   "wall_seconds": 66.87932467460632
+  }
+ },
+ "sha256": "4550ab1b938f0c50cf2f79a058d127ed3b80285f3f1d1a595131056ab5e380ed"
+}

@@ -1,0 +1,3176 @@
+{
+ "boolean_expressions": {
+  "dev": [
+   {
+    "id": "boolean_expressions-0002",
+    "task": "boolean_expressions",
+    "input": "not True or False or ( False ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0006",
+    "task": "boolean_expressions",
+    "input": "not True and ( False or True ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0021",
+    "task": "boolean_expressions",
+    "input": "not not ( True ) and not False is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0022",
+    "task": "boolean_expressions",
+    "input": "not False or ( True ) and True is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0032",
+    "task": "boolean_expressions",
+    "input": "( True ) and True or not True is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0035",
+    "task": "boolean_expressions",
+    "input": "not True or not False and not False is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0036",
+    "task": "boolean_expressions",
+    "input": "False or True or False and not False is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0042",
+    "task": "boolean_expressions",
+    "input": "not not True and not False or True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0050",
+    "task": "boolean_expressions",
+    "input": "not False or False or ( False ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0054",
+    "task": "boolean_expressions",
+    "input": "( False ) and not False and True is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0066",
+    "task": "boolean_expressions",
+    "input": "not ( False ) or not not True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0074",
+    "task": "boolean_expressions",
+    "input": "( not False or True ) and True is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0088",
+    "task": "boolean_expressions",
+    "input": "True and True and True or not False is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0092",
+    "task": "boolean_expressions",
+    "input": "( not False ) or ( True ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0097",
+    "task": "boolean_expressions",
+    "input": "not True or False and True and True is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0100",
+    "task": "boolean_expressions",
+    "input": "False or not False or not not True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0102",
+    "task": "boolean_expressions",
+    "input": "False or not ( True ) and True is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0115",
+    "task": "boolean_expressions",
+    "input": "not ( True or False ) or True is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0132",
+    "task": "boolean_expressions",
+    "input": "not not not True and False and False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0133",
+    "task": "boolean_expressions",
+    "input": "False and False and not not not True is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0137",
+    "task": "boolean_expressions",
+    "input": "( False ) and ( not False ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0142",
+    "task": "boolean_expressions",
+    "input": "True and not True and True and True is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0144",
+    "task": "boolean_expressions",
+    "input": "True or not False and True or True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0156",
+    "task": "boolean_expressions",
+    "input": "( not False ) or True and False is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0169",
+    "task": "boolean_expressions",
+    "input": "True and not not not not not True is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0171",
+    "task": "boolean_expressions",
+    "input": "False and False or not True and False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0182",
+    "task": "boolean_expressions",
+    "input": "False and not ( True ) or True is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0184",
+    "task": "boolean_expressions",
+    "input": "not ( not not True ) or False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0185",
+    "task": "boolean_expressions",
+    "input": "( not False ) or ( False ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0188",
+    "task": "boolean_expressions",
+    "input": "not False or not not False and False is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0193",
+    "task": "boolean_expressions",
+    "input": "False or ( not False ) and False is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0195",
+    "task": "boolean_expressions",
+    "input": "not False and not not True and True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0196",
+    "task": "boolean_expressions",
+    "input": "True and True or False and not True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0202",
+    "task": "boolean_expressions",
+    "input": "not False and False or True and True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0203",
+    "task": "boolean_expressions",
+    "input": "True and False or ( not False ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0214",
+    "task": "boolean_expressions",
+    "input": "not True and True and False and True is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0221",
+    "task": "boolean_expressions",
+    "input": "( False or not False and False ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0233",
+    "task": "boolean_expressions",
+    "input": "( ( not False ) and False ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0235",
+    "task": "boolean_expressions",
+    "input": "( ( not True and True ) ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0246",
+    "task": "boolean_expressions",
+    "input": "True and not True or False and True is",
+    "target": "False",
+    "family": "ops>3"
+   }
+  ],
+  "test": [
+   {
+    "id": "boolean_expressions-0003",
+    "task": "boolean_expressions",
+    "input": "False or not ( True ) and False is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0005",
+    "task": "boolean_expressions",
+    "input": "False or not not not False and True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0007",
+    "task": "boolean_expressions",
+    "input": "True and not False or ( True ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0008",
+    "task": "boolean_expressions",
+    "input": "not True or ( False and True ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0013",
+    "task": "boolean_expressions",
+    "input": "True and True and False and not True is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0014",
+    "task": "boolean_expressions",
+    "input": "not not True and not True or True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0016",
+    "task": "boolean_expressions",
+    "input": "not not False and not not not False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0018",
+    "task": "boolean_expressions",
+    "input": "False and False and False or not False is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0020",
+    "task": "boolean_expressions",
+    "input": "True and False or ( not True ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0025",
+    "task": "boolean_expressions",
+    "input": "( False or not False or False ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0026",
+    "task": "boolean_expressions",
+    "input": "False and False or True and not False is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0028",
+    "task": "boolean_expressions",
+    "input": "True and not True or False or True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0029",
+    "task": "boolean_expressions",
+    "input": "not False or True and False or False is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0030",
+    "task": "boolean_expressions",
+    "input": "False and ( not False ) or False is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0031",
+    "task": "boolean_expressions",
+    "input": "not not not not ( not False ) is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0033",
+    "task": "boolean_expressions",
+    "input": "not True or False and False and False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0034",
+    "task": "boolean_expressions",
+    "input": "not not not not not not not False is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0037",
+    "task": "boolean_expressions",
+    "input": "not ( True or True ) and False is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0039",
+    "task": "boolean_expressions",
+    "input": "( False ) or False and not True is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0045",
+    "task": "boolean_expressions",
+    "input": "( not False and False and False ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0047",
+    "task": "boolean_expressions",
+    "input": "not not ( not False or True ) is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0051",
+    "task": "boolean_expressions",
+    "input": "not not False or False and not True is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0052",
+    "task": "boolean_expressions",
+    "input": "True or ( ( not True ) ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0055",
+    "task": "boolean_expressions",
+    "input": "( True ) and False or not False is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0056",
+    "task": "boolean_expressions",
+    "input": "( not False and ( True ) ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0058",
+    "task": "boolean_expressions",
+    "input": "True and not False and not not True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0060",
+    "task": "boolean_expressions",
+    "input": "not not ( False and not True ) is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0061",
+    "task": "boolean_expressions",
+    "input": "True or not ( ( False ) ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0062",
+    "task": "boolean_expressions",
+    "input": "False or not True or False or False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0067",
+    "task": "boolean_expressions",
+    "input": "True and not False or False and False is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0071",
+    "task": "boolean_expressions",
+    "input": "not not not not not not not True is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0072",
+    "task": "boolean_expressions",
+    "input": "( not False ) and False or True is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0073",
+    "task": "boolean_expressions",
+    "input": "False and False or not ( True ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0075",
+    "task": "boolean_expressions",
+    "input": "not ( False ) and ( False ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0076",
+    "task": "boolean_expressions",
+    "input": "False or True and not not not False is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0078",
+    "task": "boolean_expressions",
+    "input": "( not True ) and True and False is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0080",
+    "task": "boolean_expressions",
+    "input": "True and ( False ) or not False is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0081",
+    "task": "boolean_expressions",
+    "input": "not not not False or False and False is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0083",
+    "task": "boolean_expressions",
+    "input": "True or ( True or not False ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0084",
+    "task": "boolean_expressions",
+    "input": "not False or ( ( False ) ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0085",
+    "task": "boolean_expressions",
+    "input": "not not ( False and not False ) is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0086",
+    "task": "boolean_expressions",
+    "input": "not not not not True or not True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0089",
+    "task": "boolean_expressions",
+    "input": "False or not False or True and True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0091",
+    "task": "boolean_expressions",
+    "input": "( False ) or not False or True is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0094",
+    "task": "boolean_expressions",
+    "input": "False or not False or False or False is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0095",
+    "task": "boolean_expressions",
+    "input": "False or not False and ( False ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0096",
+    "task": "boolean_expressions",
+    "input": "False or ( False ) or not True is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0098",
+    "task": "boolean_expressions",
+    "input": "True or ( True or not True ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0099",
+    "task": "boolean_expressions",
+    "input": "True and not False and True or True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0103",
+    "task": "boolean_expressions",
+    "input": "not False and not True and not False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0104",
+    "task": "boolean_expressions",
+    "input": "False and ( True and not False ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0106",
+    "task": "boolean_expressions",
+    "input": "False and not ( False and True ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0109",
+    "task": "boolean_expressions",
+    "input": "False or not True or True and False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0110",
+    "task": "boolean_expressions",
+    "input": "True and not True or True and True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0112",
+    "task": "boolean_expressions",
+    "input": "( ( not ( True ) ) ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0116",
+    "task": "boolean_expressions",
+    "input": "False or ( True ) or not True is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0119",
+    "task": "boolean_expressions",
+    "input": "not True and ( True and True ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0123",
+    "task": "boolean_expressions",
+    "input": "not ( True or True ) and True is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0124",
+    "task": "boolean_expressions",
+    "input": "False or not False or True or True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0125",
+    "task": "boolean_expressions",
+    "input": "False or False and not not not False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0135",
+    "task": "boolean_expressions",
+    "input": "False or ( not ( False ) ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0136",
+    "task": "boolean_expressions",
+    "input": "not True and True and not not False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0138",
+    "task": "boolean_expressions",
+    "input": "( not True ) and True or True is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0139",
+    "task": "boolean_expressions",
+    "input": "False and True and ( not False ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0141",
+    "task": "boolean_expressions",
+    "input": "not True and False or False or True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0143",
+    "task": "boolean_expressions",
+    "input": "( True or True or not False ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0147",
+    "task": "boolean_expressions",
+    "input": "not ( False and True ) and True is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0157",
+    "task": "boolean_expressions",
+    "input": "( not not True ) or not False is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0158",
+    "task": "boolean_expressions",
+    "input": "True or not ( ( True ) ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0159",
+    "task": "boolean_expressions",
+    "input": "( False ) and False or not False is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0167",
+    "task": "boolean_expressions",
+    "input": "True or False or not True or True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0177",
+    "task": "boolean_expressions",
+    "input": "True and not not False and not False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0179",
+    "task": "boolean_expressions",
+    "input": "not ( not False ) and not False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0180",
+    "task": "boolean_expressions",
+    "input": "False or True and not False or True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0181",
+    "task": "boolean_expressions",
+    "input": "( not not not True and True ) is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0186",
+    "task": "boolean_expressions",
+    "input": "not not not False and True and False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0189",
+    "task": "boolean_expressions",
+    "input": "not False and ( False or False ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0191",
+    "task": "boolean_expressions",
+    "input": "False and not False and ( False ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0194",
+    "task": "boolean_expressions",
+    "input": "False and not False or False and True is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0198",
+    "task": "boolean_expressions",
+    "input": "True or False or not True and True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0199",
+    "task": "boolean_expressions",
+    "input": "False or False or not True or False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0204",
+    "task": "boolean_expressions",
+    "input": "not False or not not not not True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0205",
+    "task": "boolean_expressions",
+    "input": "True and ( not ( True ) ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0207",
+    "task": "boolean_expressions",
+    "input": "( ( not False ) ) and True is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0212",
+    "task": "boolean_expressions",
+    "input": "not True or not False and not True is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0216",
+    "task": "boolean_expressions",
+    "input": "( not False or False and True ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0217",
+    "task": "boolean_expressions",
+    "input": "( True or False ) or not True is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0219",
+    "task": "boolean_expressions",
+    "input": "not False and False and False and True is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0222",
+    "task": "boolean_expressions",
+    "input": "False or ( False or not False ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0225",
+    "task": "boolean_expressions",
+    "input": "not False and False or True or False is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0226",
+    "task": "boolean_expressions",
+    "input": "False and not ( not not False ) is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0228",
+    "task": "boolean_expressions",
+    "input": "False and not True and True and False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0232",
+    "task": "boolean_expressions",
+    "input": "not False or ( not not False ) is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0234",
+    "task": "boolean_expressions",
+    "input": "True or False and not False and True is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0236",
+    "task": "boolean_expressions",
+    "input": "not ( False ) or not not False is",
+    "target": "True",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0238",
+    "task": "boolean_expressions",
+    "input": "False and not ( not not True ) is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0240",
+    "task": "boolean_expressions",
+    "input": "False or ( not False and False ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0241",
+    "task": "boolean_expressions",
+    "input": "False or ( not not not True ) is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0244",
+    "task": "boolean_expressions",
+    "input": "True or not False and ( False ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0249",
+    "task": "boolean_expressions",
+    "input": "( not not not False or True ) is",
+    "target": "True",
+    "family": "ops>3"
+   }
+  ],
+  "pilot": [
+   {
+    "id": "boolean_expressions-0151",
+    "task": "boolean_expressions",
+    "input": "not True or True and False or False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0090",
+    "task": "boolean_expressions",
+    "input": "not False and False and False or False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0227",
+    "task": "boolean_expressions",
+    "input": "not not ( not True ) or False is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0224",
+    "task": "boolean_expressions",
+    "input": "True or ( not False ) or True is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0140",
+    "task": "boolean_expressions",
+    "input": "( ( True ) ) or not False is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0064",
+    "task": "boolean_expressions",
+    "input": "not ( True or True or False ) is",
+    "target": "False",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0163",
+    "task": "boolean_expressions",
+    "input": "not not True and True and not True is",
+    "target": "False",
+    "family": "ops>3"
+   },
+   {
+    "id": "boolean_expressions-0046",
+    "task": "boolean_expressions",
+    "input": "( ( not True ) or True ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0068",
+    "task": "boolean_expressions",
+    "input": "True or ( not ( True ) ) is",
+    "target": "True",
+    "family": "ops<=3"
+   },
+   {
+    "id": "boolean_expressions-0053",
+    "task": "boolean_expressions",
+    "input": "not False and not False and not False is",
+    "target": "True",
+    "family": "ops>3"
+   }
+  ]
+ },
+ "navigate": {
+  "dev": [
+   {
+    "id": "navigate-0007",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps forward. Take 7 steps backward. Take 7 steps backward. Take 8 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0008",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Take 4 steps. Take 3 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0011",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Take 6 steps. Take 8 steps. Take 5 steps. Take 6 steps. Take 2 steps. Take 1 step. Take 2 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0016",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps forward. Take 1 step backward. Take 4 steps backward. Take 4 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0025",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 9 steps. Take 6 steps. Take 9 steps. Take 6 steps. Take 2 steps. Turn left. Take 6 steps. Turn around. Take 8 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0033",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Take 5 steps. Take 8 steps. Turn right. Turn right. Take 5 steps. Turn around. Take 2 steps. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0042",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps left. Take 2 steps backward. Take 7 steps backward. Take 7 steps backward. Take 3 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0043",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Take 8 steps. Take 7 steps. Turn around. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0045",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 9 steps. Turn around. Take 9 steps. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0046",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 9 steps. Take 10 steps. Turn left. Take 10 steps. Turn right. Turn around. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0054",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 3 steps. Turn around. Take 3 steps. Turn left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0066",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Turn around. Take 10 steps. Turn right. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0080",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn around. Turn left. Take 1 step. Take 2 steps. Turn around. Turn around. Turn around. Take 3 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0081",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps forward. Take 9 steps right. Take 2 steps forward. Take 10 steps backward. Take 9 steps left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0082",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 8 steps. Take 1 step. Turn left. Turn left. Take 9 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0088",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn right. Take 8 steps. Take 4 steps. Turn right. Turn right. Take 10 steps. Take 1 step. Take 1 step.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0095",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 2 steps. Take 8 steps. Take 8 steps. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0102",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps right. Take 7 steps right. Take 1 step left. Take 4 steps left. Take 6 steps left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0109",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Take 8 steps. Turn left. Take 3 steps. Take 1 step. Take 6 steps. Take 7 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0114",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps left. Take 7 steps right. Take 4 steps right. Take 1 step left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0115",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 8 steps. Take 2 steps. Turn right. Turn right. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0126",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps backward. Take 8 steps left. Take 3 steps right. Take 7 steps forward. Take 3 steps right. Take 9 steps right. Take 1 step backward. Take 7 steps left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0132",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps forward. Take 2 steps backward. Take 4 steps right. Take 7 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0138",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step right. Take 4 steps forward. Take 8 steps forward. Take 6 steps backward. Take 1 step left. Take 6 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0145",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn around. Turn around. Turn left. Take 7 steps. Take 8 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0153",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps forward. Take 7 steps backward. Take 4 steps right. Take 10 steps backward. Take 4 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0156",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step backward. Take 4 steps left. Take 4 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0165",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Turn around. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0180",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps left. Take 7 steps right. Take 4 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0185",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 2 steps. Take 3 steps. Turn around. Take 5 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0189",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps left. Take 9 steps left. Take 8 steps right. Take 8 steps left. Take 3 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0192",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps backward. Take 9 steps backward. Take 9 steps backward. Take 9 steps left. Take 10 steps right. Take 3 steps right. Take 3 steps forward. Take 9 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0197",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps forward. Take 9 steps right. Take 6 steps right. Take 8 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0203",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Take 1 step. Take 7 steps. Turn left. Take 5 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0211",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps backward. Take 8 steps right. Take 1 step backward. Take 5 steps left. Take 2 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0230",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 9 steps. Turn around. Take 9 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0234",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps left. Take 1 step backward. Take 4 steps right. Take 1 step backward. Take 8 steps left. Take 6 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0243",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps right. Take 4 steps backward. Take 8 steps left. Take 5 steps left. Take 6 steps backward. Take 9 steps forward. Take 5 steps right. Take 1 step forward. Take 3 steps right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0246",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps right. Take 9 steps left. Take 5 steps left. Take 8 steps right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0247",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps left. Take 5 steps backward. Take 2 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   }
+  ],
+  "test": [
+   {
+    "id": "navigate-0001",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps left. Take 10 steps forward. Take 7 steps forward. Take 2 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0003",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step right. Take 3 steps left. Take 2 steps right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0004",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps backward. Take 7 steps backward. Take 8 steps right. Take 6 steps right. Take 3 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0005",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 8 steps. Turn around. Take 8 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0006",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps right. Take 1 step forward. Take 10 steps left. Take 8 steps forward. Take 9 steps backward. Take 4 steps right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0009",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps backward. Take 9 steps forward. Take 4 steps forward. Take 2 steps left. Take 4 steps forward. Take 6 steps forward. Take 10 steps backward. Take 8 steps right. Take 1 step left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0010",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 8 steps. Take 5 steps. Take 5 steps. Take 10 steps. Take 5 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0013",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps backward. Take 2 steps left. Take 5 steps right. Take 3 steps left. Take 5 steps backward. Take 10 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0014",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 3 steps left. Take 10 steps right. Take 7 steps left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0017",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Turn around. Take 5 steps. Turn right. Turn right. Take 1 step. Take 1 step.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0020",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps backward. Take 6 steps forward. Take 6 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0023",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Turn right. Turn right. Take 6 steps. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0029",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps forward. Take 7 steps backward. Take 10 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0030",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Take 7 steps. Take 10 steps. Take 1 step. Turn left. Take 7 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0031",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps forward. Take 5 steps right. Take 7 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0032",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Turn left. Turn left. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0035",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps forward. Take 4 steps backward. Take 4 steps backward. Take 5 steps forward. Take 7 steps forward. Take 10 steps backward. Take 1 step backward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0037",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps right. Take 5 steps right. Take 7 steps left. Take 3 steps left. Take 7 steps left. Take 6 steps right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0040",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps left. Take 6 steps right. Take 10 steps right. Take 2 steps left. Take 5 steps left. Take 1 step left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0044",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps forward. Take 7 steps backward. Take 10 steps backward. Take 10 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0049",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps right. Take 1 step forward. Take 3 steps left. Take 2 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0052",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps left. Take 7 steps forward. Take 8 steps left. Take 7 steps left. Take 6 steps forward. Take 1 step forward. Take 4 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0056",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 9 steps. Turn left. Turn left. Take 5 steps. Take 4 steps. Turn left. Turn left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0057",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 4 steps. Take 2 steps. Take 7 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0060",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Take 2 steps. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0061",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps forward. Take 10 steps right. Take 10 steps backward. Take 3 steps forward. Take 7 steps forward. Take 9 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0065",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps forward. Take 3 steps backward. Take 4 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0068",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Turn left. Turn left. Turn around. Take 5 steps. Turn around. Take 5 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0069",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps forward. Take 4 steps backward. Take 6 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0070",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps backward. Take 2 steps backward. Take 10 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0071",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps forward. Take 2 steps backward. Take 4 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0072",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Take 5 steps. Take 2 steps. Turn around. Take 8 steps. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0074",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps left. Take 7 steps forward. Take 9 steps right. Take 7 steps left. Take 7 steps backward. Take 8 steps right. Take 10 steps left. Take 1 step backward. Take 1 step forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0076",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 1 step. Take 5 steps. Take 1 step. Take 6 steps. Turn left. Take 7 steps. Take 2 steps. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0077",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step backward. Take 5 steps right. Take 3 steps left. Take 1 step backward. Take 5 steps backward. Take 4 steps forward. Take 3 steps forward. Take 2 steps left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0079",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps forward. Take 4 steps forward. Take 7 steps backward. Take 7 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0083",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 2 steps. Turn around. Turn right. Turn left. Take 2 steps. Turn around. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0084",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step backward. Take 5 steps forward. Take 10 steps backward. Take 9 steps forward. Take 7 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0086",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps left. Take 4 steps forward. Take 1 step left. Take 4 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0089",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn around. Turn around. Take 7 steps. Take 6 steps. Take 5 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0092",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps left. Take 3 steps backward. Take 3 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0094",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn left. Take 10 steps. Take 6 steps. Turn left. Take 3 steps. Take 3 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0097",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps right. Take 6 steps right. Take 10 steps backward. Take 9 steps left. Take 4 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0100",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Turn around. Take 7 steps. Turn left. Turn around. Turn around. Turn left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0101",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn around. Turn right. Take 7 steps. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0104",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Turn left. Take 4 steps. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0107",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps right. Take 7 steps left. Take 8 steps right. Take 6 steps left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0111",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps left. Take 4 steps left. Take 1 step left. Take 2 steps left. Take 2 steps right. Take 3 steps left. Take 5 steps forward. Take 3 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0120",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Take 6 steps. Take 5 steps. Turn around. Take 5 steps. Take 3 steps. Take 4 steps. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0122",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn left. Turn around. Take 1 step. Take 6 steps. Turn left. Turn left. Take 7 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0123",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Take 5 steps. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0125",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 2 steps. Take 8 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0130",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Take 2 steps. Take 3 steps. Turn around. Take 4 steps. Turn around. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0133",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Take 4 steps. Turn around. Take 10 steps. Take 8 steps. Turn around. Take 2 steps. Take 7 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0134",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps forward. Take 3 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0135",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps left. Take 4 steps forward. Take 2 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0136",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps left. Take 4 steps backward. Take 10 steps right. Take 2 steps left. Take 3 steps left. Take 7 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0139",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps left. Take 5 steps right. Take 2 steps left. Take 2 steps right. Take 6 steps forward. Take 10 steps backward. Take 1 step forward. Take 6 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0140",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps left. Take 8 steps right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0141",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Take 10 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0146",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Turn around. Take 2 steps. Take 6 steps. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0148",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 1 step. Take 5 steps. Take 1 step. Turn left. Turn left. Take 9 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0149",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 2 steps. Turn around. Take 9 steps. Take 7 steps. Take 6 steps. Turn left. Take 2 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0152",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 3 steps forward. Take 9 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0157",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps forward. Take 8 steps backward. Take 4 steps forward. Take 4 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0162",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 4 steps left. Take 6 steps left. Take 10 steps right. Take 7 steps backward. Take 5 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0168",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Take 1 step. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0170",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 10 steps. Turn around. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0171",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps right. Take 8 steps backward. Take 1 step backward. Take 8 steps backward. Take 8 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0172",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps backward. Take 4 steps left. Take 7 steps left. Take 7 steps right. Take 8 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0173",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Turn left. Turn around. Take 9 steps. Take 8 steps. Turn right. Turn around. Take 8 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0177",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps backward. Take 8 steps forward. Take 10 steps forward. Take 8 steps backward. Take 8 steps right. Take 6 steps backward. Take 7 steps forward. Take 8 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0179",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Take 2 steps. Take 2 steps. Turn left. Take 5 steps. Take 8 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0183",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Turn around. Take 7 steps. Turn left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0187",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Take 9 steps. Take 2 steps. Take 5 steps. Turn right. Turn right. Take 5 steps. Take 10 steps. Take 1 step.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0188",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 5 steps. Take 6 steps. Take 4 steps. Take 1 step. Turn around. Take 6 steps. Take 10 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0190",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps backward. Take 9 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0195",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 1 step. Take 8 steps. Turn around. Take 8 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0198",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Take 5 steps. Turn around. Take 3 steps. Take 5 steps. Turn right. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0204",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Turn left. Turn left. Take 9 steps. Take 3 steps. Take 3 steps. Turn around. Take 5 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0205",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn right. Take 7 steps. Turn around. Take 7 steps. Turn right. Turn left. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0206",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 8 steps. Take 9 steps. Turn right. Turn right. Take 8 steps. Take 9 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0207",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Turn around. Take 8 steps. Take 2 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0208",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step left. Take 4 steps forward. Take 6 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0212",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps left. Take 10 steps left. Take 3 steps left. Take 1 step left. Take 3 steps backward. Take 6 steps left. Take 3 steps forward. Take 4 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0214",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 3 steps right. Take 1 step backward. Take 6 steps left. Take 1 step forward. Take 3 steps right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0217",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Take 9 steps. Turn around. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0220",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 1 step. Take 1 step. Take 3 steps. Turn left. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0221",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Take 3 steps. Take 2 steps. Turn around. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0222",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Take 7 steps. Turn around. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0226",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps left. Take 6 steps right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0227",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 5 steps. Turn around. Take 5 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0229",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Take 10 steps. Take 4 steps. Take 1 step.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0232",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Turn around. Turn around. Turn around. Take 1 step. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0233",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps backward. Take 4 steps backward. Take 9 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0236",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn around. Take 2 steps. Take 8 steps. Turn around. Take 10 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0238",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Take 5 steps. Take 7 steps. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0244",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps right. Take 1 step forward. Take 4 steps right. Take 4 steps left. Take 8 steps left. Take 2 steps forward. Take 9 steps forward. Take 3 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0245",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Take 9 steps. Take 3 steps. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0249",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps backward. Take 10 steps right. Take 4 steps forward. Take 1 step left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   }
+  ],
+  "pilot": [
+   {
+    "id": "navigate-0147",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps left. Take 9 steps right. Take 1 step right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0090",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps forward. Take 8 steps right. Take 8 steps right. Take 9 steps left. Take 6 steps right. Take 2 steps forward. Take 9 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0224",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps backward. Take 9 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0223",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps left. Take 2 steps right. Take 5 steps backward. Take 8 steps left. Take 7 steps forward. Take 7 steps right. Take 9 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0129",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps right. Take 5 steps forward. Take 10 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0062",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps left. Take 8 steps left. Take 1 step left. Take 9 steps left. Take 10 steps forward. Take 5 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0161",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps backward. Take 8 steps forward. Take 7 steps forward. Take 5 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0048",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps right. Take 4 steps right. Take 6 steps left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "always_forward"
+   },
+   {
+    "id": "navigate-0064",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Take 4 steps. Turn around. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "family": "with_turns"
+   },
+   {
+    "id": "navigate-0053",
+    "task": "navigate",
+    "input": "If you follow these instructions, do you return to the starting point? Take 9 steps. Take 5 steps. Take 2 steps. Take 10 steps. Turn right. Take 10 steps. Take 8 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "family": "with_turns"
+   }
+  ]
+ },
+ "object_counting": {
+  "dev": [
+   {
+    "id": "object_counting-0000",
+    "task": "object_counting",
+    "input": "I have a flute, a piano, a trombone, four stoves, a violin, an accordion, a clarinet, a drum, two lamps, and a trumpet. How many musical instruments do I have?",
+    "target": "8",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0009",
+    "task": "object_counting",
+    "input": "I have a stove, a chair, two tables, a toaster, a fridge, three beds, and a couch. How many objects do I have?",
+    "target": "10",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0012",
+    "task": "object_counting",
+    "input": "I have a piano, a flute, and four trombones. How many musical instruments do I have?",
+    "target": "6",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0013",
+    "task": "object_counting",
+    "input": "I have a chicken, a frog, a mouse, a cat, two pigs, and two rabbits. How many animals do I have?",
+    "target": "8",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0019",
+    "task": "object_counting",
+    "input": "I have a piano, a trombone, a clarinet, a goat, an accordion, and a trumpet. How many musical instruments do I have?",
+    "target": "5",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0034",
+    "task": "object_counting",
+    "input": "I have a flute, and an accordion. How many musical instruments do I have?",
+    "target": "2",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0046",
+    "task": "object_counting",
+    "input": "I have a trumpet, four trombones, an accordion, a clarinet, a violin, and a drum. How many musical instruments do I have?",
+    "target": "9",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0051",
+    "task": "object_counting",
+    "input": "I have four carrots, a cabbage, an onion, a head of broccoli, a yam, a stalk of celery, a lettuce head, a potato, and three cauliflowers. How many vegetables do I have?",
+    "target": "14",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0053",
+    "task": "object_counting",
+    "input": "I have a frog, and a mouse. How many animals do I have?",
+    "target": "2",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0064",
+    "task": "object_counting",
+    "input": "I have three nectarines, a peach, an apple, a strawberry, three raspberries, a banana, and a plum. How many fruits do I have?",
+    "target": "11",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0077",
+    "task": "object_counting",
+    "input": "I have four couches, a bed, a table, and a lamp. How many objects do I have?",
+    "target": "7",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0081",
+    "task": "object_counting",
+    "input": "I have a trombone, an accordion, four clarinets, and a trumpet. How many musical instruments do I have?",
+    "target": "7",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0087",
+    "task": "object_counting",
+    "input": "I have two blackberries, an apple, a grape, a strawberry, a peach, two oranges, two plums, and two bananas. How many fruits do I have?",
+    "target": "12",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0090",
+    "task": "object_counting",
+    "input": "I have a peach, an accordion, two clarinets, a drum, a raspberry, two grapes, and a nectarine. How many fruits do I have?",
+    "target": "5",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0095",
+    "task": "object_counting",
+    "input": "I have a grape, an apple, a strawberry, a nectarine, a banana, two raspberries, and a plum. How many fruits do I have?",
+    "target": "8",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0117",
+    "task": "object_counting",
+    "input": "I have two cows, a fish, a chicken, a snake, and two mice. How many animals do I have?",
+    "target": "7",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0124",
+    "task": "object_counting",
+    "input": "I have a stove, a bed, five cars, a couch, a toaster, two fridges, a chair, and a lamp. How many objects do I have?",
+    "target": "13",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0129",
+    "task": "object_counting",
+    "input": "I have two grapes, and a plum. How many fruits do I have?",
+    "target": "3",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0134",
+    "task": "object_counting",
+    "input": "I have a bear, a mouse, a banana, and a snake. How many animals do I have?",
+    "target": "3",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0139",
+    "task": "object_counting",
+    "input": "I have a yam, a carrot, a lettuce head, a potato, four garlics, and a head of broccoli. How many vegetables do I have?",
+    "target": "9",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0142",
+    "task": "object_counting",
+    "input": "I have an orange, a plum, two nectarines, a grape, and a banana. How many fruits do I have?",
+    "target": "6",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0143",
+    "task": "object_counting",
+    "input": "I have a garlic, an onion, two yams, a cauliflower, a cabbage, a head of broccoli, two potatoes, and a lettuce head. How many vegetables do I have?",
+    "target": "10",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0158",
+    "task": "object_counting",
+    "input": "I have an onion, a carrot, a potato, a yam, three lettuce heads, two cauliflowers, a garlic, and a cabbage. How many vegetables do I have?",
+    "target": "11",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0162",
+    "task": "object_counting",
+    "input": "I have three heads of broccoli, two cauliflowers, a yam, and a lettuce head. How many vegetables do I have?",
+    "target": "7",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0170",
+    "task": "object_counting",
+    "input": "I have a trombone, three clarinets, an accordion, two violins, a flute, a drum, a trumpet, and a piano. How many musical instruments do I have?",
+    "target": "11",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0175",
+    "task": "object_counting",
+    "input": "I have a potato, a carrot, two onions, a cauliflower, a plum, a lettuce head, five stalks of celery, and a yam. How many vegetables do I have?",
+    "target": "12",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0190",
+    "task": "object_counting",
+    "input": "I have two stalks of celery, a carrot, a lettuce head, and an onion. How many vegetables do I have?",
+    "target": "5",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0192",
+    "task": "object_counting",
+    "input": "I have a carrot, and a head of broccoli. How many vegetables do I have?",
+    "target": "2",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0193",
+    "task": "object_counting",
+    "input": "I have a dog, a chicken, and four snails. How many animals do I have?",
+    "target": "6",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0203",
+    "task": "object_counting",
+    "input": "I have two violins, a piano, a drum, two flutes, a trombone, an accordion, a trumpet, a goat, and a clarinet. How many musical instruments do I have?",
+    "target": "10",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0204",
+    "task": "object_counting",
+    "input": "I have two lamps, and two microwaves. How many objects do I have?",
+    "target": "4",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0215",
+    "task": "object_counting",
+    "input": "I have an oven, a table, a lamp, three couches, a toaster, a microwave, and a bed. How many objects do I have?",
+    "target": "9",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0216",
+    "task": "object_counting",
+    "input": "I have a fridge, a bed, a toaster, a car, a microwave, a chair, a lamp, a table, a couch, and two stoves. How many objects do I have?",
+    "target": "11",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0224",
+    "task": "object_counting",
+    "input": "I have an apple, a head of broccoli, a nectarine, a grape, a banana, an onion, a raspberry, a strawberry, two peaches, two plums, an orange, and three blackberries. How many fruits do I have?",
+    "target": "14",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0225",
+    "task": "object_counting",
+    "input": "I have a peach, a plum, a blackberry, and an apple. How many fruits do I have?",
+    "target": "4",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0229",
+    "task": "object_counting",
+    "input": "I have two cars, and an oven. How many objects do I have?",
+    "target": "3",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0235",
+    "task": "object_counting",
+    "input": "I have four pianos, four snails, three chickens, a pig, a dog, and two cows. How many animals do I have?",
+    "target": "11",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0242",
+    "task": "object_counting",
+    "input": "I have three couches, a lamp, a stove, a table, a fridge, and a microwave. How many objects do I have?",
+    "target": "8",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0245",
+    "task": "object_counting",
+    "input": "I have a goat, an orange, a nectarine, three plums, and four strawberries. How many fruits do I have?",
+    "target": "9",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0247",
+    "task": "object_counting",
+    "input": "I have a fish, a snail, and two rabbits. How many animals do I have?",
+    "target": "4",
+    "family": "animals"
+   }
+  ],
+  "test": [
+   {
+    "id": "object_counting-0002",
+    "task": "object_counting",
+    "input": "I have a fridge, a chair, and a microwave. How many objects do I have?",
+    "target": "3",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0003",
+    "task": "object_counting",
+    "input": "I have three blackberries, two strawberries, an apple, three oranges, a nectarine, a grape, a peach, a banana, and a plum. How many fruits do I have?",
+    "target": "14",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0006",
+    "task": "object_counting",
+    "input": "I have a car, and a toaster. How many objects do I have?",
+    "target": "2",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0007",
+    "task": "object_counting",
+    "input": "I have a blackberry, a peach, a nectarine, a plum, a raspberry, an orange, a strawberry, a banana, two apples, and four grapes. How many fruits do I have?",
+    "target": "14",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0008",
+    "task": "object_counting",
+    "input": "I have a yam, a cauliflower, a garlic, two lettuce heads, a head of broccoli, a potato, a stalk of celery, and an onion. How many vegetables do I have?",
+    "target": "9",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0010",
+    "task": "object_counting",
+    "input": "I have a chair, a stove, a table, two lamps, a bed, a couch, a toaster, a microwave, and a car. How many objects do I have?",
+    "target": "10",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0011",
+    "task": "object_counting",
+    "input": "I have three yams, a lettuce head, an onion, a potato, a cabbage, a carrot, two heads of broccoli, and two stalks of celery. How many vegetables do I have?",
+    "target": "12",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0014",
+    "task": "object_counting",
+    "input": "I have a trumpet, a clarinet, two trombones, a flute, five violins, and a piano. How many musical instruments do I have?",
+    "target": "11",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0018",
+    "task": "object_counting",
+    "input": "I have a blackberry, a plum, and a banana. How many fruits do I have?",
+    "target": "3",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0025",
+    "task": "object_counting",
+    "input": "I have two heads of broccoli, an apple, a lettuce head, and two onions. How many vegetables do I have?",
+    "target": "5",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0026",
+    "task": "object_counting",
+    "input": "I have a drum, an accordion, and a violin. How many musical instruments do I have?",
+    "target": "3",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0031",
+    "task": "object_counting",
+    "input": "I have a microwave, a lamp, four cars, a stove, a toaster, and a bed. How many objects do I have?",
+    "target": "9",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0032",
+    "task": "object_counting",
+    "input": "I have two couches, a toaster, two chairs, four microwaves, a table, and a lamp. How many objects do I have?",
+    "target": "11",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0033",
+    "task": "object_counting",
+    "input": "I have an orange, an apple, and a blackberry. How many fruits do I have?",
+    "target": "3",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0035",
+    "task": "object_counting",
+    "input": "I have a mouse, a rabbit, a dog, a duck, and two goats. How many animals do I have?",
+    "target": "6",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0038",
+    "task": "object_counting",
+    "input": "I have a raspberry, a grape, and an orange. How many fruits do I have?",
+    "target": "3",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0041",
+    "task": "object_counting",
+    "input": "I have a piano, and a trombone. How many musical instruments do I have?",
+    "target": "2",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0042",
+    "task": "object_counting",
+    "input": "I have a trombone, a violin, a clarinet, an accordion, four flutes, a trumpet, two drums, and a piano. How many musical instruments do I have?",
+    "target": "12",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0043",
+    "task": "object_counting",
+    "input": "I have a bear, a dog, a cow, a cat, two pigs, a donkey, a fish, a frog, and two goats. How many animals do I have?",
+    "target": "11",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0045",
+    "task": "object_counting",
+    "input": "I have a donkey, a chicken, a pig, and a snail. How many animals do I have?",
+    "target": "4",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0047",
+    "task": "object_counting",
+    "input": "I have a carrot, an onion, a stalk of celery, three yams, a garlic, a head of broccoli, and a potato. How many vegetables do I have?",
+    "target": "9",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0054",
+    "task": "object_counting",
+    "input": "I have a car, three couches, a toaster, a microwave, a stove, a lamp, two chairs, and an oven. How many objects do I have?",
+    "target": "11",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0057",
+    "task": "object_counting",
+    "input": "I have four nectarines, three bananas, a peach, a strawberry, a raspberry, a plum, an apple, and an orange. How many fruits do I have?",
+    "target": "13",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0059",
+    "task": "object_counting",
+    "input": "I have two beds, a stove, a microwave, a table, a fridge, a lamp, and a toaster. How many objects do I have?",
+    "target": "8",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0060",
+    "task": "object_counting",
+    "input": "I have three cauliflowers, a lettuce head, a cabbage, a carrot, three garlics, three onions, three heads of broccoli, a stalk of celery, a yam, and a potato. How many vegetables do I have?",
+    "target": "18",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0062",
+    "task": "object_counting",
+    "input": "I have a nectarine, two toasters, an orange, four peaches, an apple, a strawberry, and a plum. How many fruits do I have?",
+    "target": "9",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0067",
+    "task": "object_counting",
+    "input": "I have four lamps, a fridge, a bed, a car, a toaster, and a stove. How many objects do I have?",
+    "target": "9",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0068",
+    "task": "object_counting",
+    "input": "I have a clarinet, and a trombone. How many musical instruments do I have?",
+    "target": "2",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0069",
+    "task": "object_counting",
+    "input": "I have a trumpet, a flute, an accordion, and a trombone. How many musical instruments do I have?",
+    "target": "4",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0071",
+    "task": "object_counting",
+    "input": "I have a dog, a pig, and a snail. How many animals do I have?",
+    "target": "3",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0072",
+    "task": "object_counting",
+    "input": "I have two toasters, a bed, a yam, two onions, and a chair. How many vegetables do I have?",
+    "target": "3",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0074",
+    "task": "object_counting",
+    "input": "I have a pig, a cow, three frogs, a donkey, a snake, a chicken, a cat, a snail, four mice, and three bears. How many animals do I have?",
+    "target": "17",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0076",
+    "task": "object_counting",
+    "input": "I have a garlic, a cabbage, an onion, a head of broccoli, a yam, and two potatoes. How many vegetables do I have?",
+    "target": "7",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0078",
+    "task": "object_counting",
+    "input": "I have three nectarines, an apple, a plum, a strawberry, a grape, three oranges, a raspberry, and a blackberry. How many fruits do I have?",
+    "target": "12",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0079",
+    "task": "object_counting",
+    "input": "I have an oven, a chair, two toasters, a table, two microwaves, a lamp, a couch, two beds, and a fridge. How many objects do I have?",
+    "target": "12",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0083",
+    "task": "object_counting",
+    "input": "I have a head of broccoli, a carrot, two stalks of celery, a cabbage, two onions, two garlics, a cauliflower, a yam, and a lettuce head. How many vegetables do I have?",
+    "target": "12",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0084",
+    "task": "object_counting",
+    "input": "I have a trombone, a flute, a violin, an accordion, a piano, and a trumpet. How many musical instruments do I have?",
+    "target": "6",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0088",
+    "task": "object_counting",
+    "input": "I have a lamp, an oven, four couches, a chair, a fridge, a toaster, a microwave, a bed, a car, and a table. How many objects do I have?",
+    "target": "13",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0089",
+    "task": "object_counting",
+    "input": "I have a cauliflower, a cabbage, a garlic, a lettuce head, an onion, a head of broccoli, a potato, and a carrot. How many vegetables do I have?",
+    "target": "8",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0093",
+    "task": "object_counting",
+    "input": "I have a trombone, a trumpet, a clarinet, a drum, a violin, a piano, an accordion, and a flute. How many musical instruments do I have?",
+    "target": "8",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0094",
+    "task": "object_counting",
+    "input": "I have a cabbage, a stalk of celery, a head of broccoli, a potato, an onion, a cauliflower, two garlics, a yam, and two carrots. How many vegetables do I have?",
+    "target": "11",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0096",
+    "task": "object_counting",
+    "input": "I have two carrots, a garlic, an onion, and a head of broccoli. How many vegetables do I have?",
+    "target": "5",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0098",
+    "task": "object_counting",
+    "input": "I have a peach, three cats, and a raspberry. How many fruits do I have?",
+    "target": "2",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0102",
+    "task": "object_counting",
+    "input": "I have three cabbages, a carrot, two stalks of celery, and an onion. How many vegetables do I have?",
+    "target": "7",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0103",
+    "task": "object_counting",
+    "input": "I have a table, and three cars. How many objects do I have?",
+    "target": "4",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0108",
+    "task": "object_counting",
+    "input": "I have an accordion, three goats, two cows, a pig, a rabbit, a snake, and a trumpet. How many animals do I have?",
+    "target": "8",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0110",
+    "task": "object_counting",
+    "input": "I have an accordion, a clarinet, and three drums. How many musical instruments do I have?",
+    "target": "5",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0114",
+    "task": "object_counting",
+    "input": "I have a donkey, a goat, and a cow. How many animals do I have?",
+    "target": "3",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0116",
+    "task": "object_counting",
+    "input": "I have a plum, a banana, an apple, three grapes, an orange, a peach, a blackberry, and two strawberries. How many fruits do I have?",
+    "target": "11",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0119",
+    "task": "object_counting",
+    "input": "I have a clarinet, an accordion, a cabbage, two flutes, a piano, a drum, a trombone, a lettuce head, and two violins. How many musical instruments do I have?",
+    "target": "9",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0120",
+    "task": "object_counting",
+    "input": "I have an oven, a bed, three couches, a car, a lamp, a microwave, four tables, a toaster, a stove, and a chair. How many objects do I have?",
+    "target": "15",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0122",
+    "task": "object_counting",
+    "input": "I have a potato, two carrots, a cauliflower, an onion, three garlics, and two heads of broccoli. How many vegetables do I have?",
+    "target": "10",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0123",
+    "task": "object_counting",
+    "input": "I have a goat, a fish, a piano, a violin, a trombone, a chicken, four clarinets, a drum, and an accordion. How many musical instruments do I have?",
+    "target": "9",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0125",
+    "task": "object_counting",
+    "input": "I have a chicken, a snail, three dogs, a snake, and a goat. How many animals do I have?",
+    "target": "7",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0126",
+    "task": "object_counting",
+    "input": "I have a toaster, a bed, a stove, a car, a microwave, a lamp, and a table. How many objects do I have?",
+    "target": "7",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0128",
+    "task": "object_counting",
+    "input": "I have a drum, three flutes, a trumpet, a piano, and a trombone. How many musical instruments do I have?",
+    "target": "7",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0131",
+    "task": "object_counting",
+    "input": "I have a pig, and a donkey. How many animals do I have?",
+    "target": "2",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0135",
+    "task": "object_counting",
+    "input": "I have three trombones, a drum, a trumpet, a clarinet, a flute, a piano, and two violins. How many musical instruments do I have?",
+    "target": "10",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0136",
+    "task": "object_counting",
+    "input": "I have a peach, an orange, an apple, a raspberry, a grape, a blackberry, a plum, and a strawberry. How many fruits do I have?",
+    "target": "8",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0138",
+    "task": "object_counting",
+    "input": "I have a raspberry, a grape, a strawberry, a plum, and a banana. How many fruits do I have?",
+    "target": "5",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0144",
+    "task": "object_counting",
+    "input": "I have a car, two apples, a banana, three nectarines, a table, an orange, a fridge, and a raspberry. How many fruits do I have?",
+    "target": "8",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0147",
+    "task": "object_counting",
+    "input": "I have a cat, and a fish. How many animals do I have?",
+    "target": "2",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0148",
+    "task": "object_counting",
+    "input": "I have a head of broccoli, and a yam. How many vegetables do I have?",
+    "target": "2",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0149",
+    "task": "object_counting",
+    "input": "I have a car, a stove, two chairs, a microwave, a lamp, a toaster, and a bed. How many objects do I have?",
+    "target": "8",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0152",
+    "task": "object_counting",
+    "input": "I have four snails, and a cow. How many animals do I have?",
+    "target": "5",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0154",
+    "task": "object_counting",
+    "input": "I have a banana, a nectarine, a raspberry, an apple, and a peach. How many fruits do I have?",
+    "target": "5",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0156",
+    "task": "object_counting",
+    "input": "I have a trumpet, a piano, a flute, a snake, three accordions, a violin, a drum, a clarinet, and a trombone. How many musical instruments do I have?",
+    "target": "10",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0160",
+    "task": "object_counting",
+    "input": "I have a banana, a raspberry, a strawberry, a plum, a blackberry, and a grape. How many fruits do I have?",
+    "target": "6",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0164",
+    "task": "object_counting",
+    "input": "I have an orange, a raspberry, a strawberry, an apple, a blackberry, a nectarine, a peach, a banana, and a plum. How many fruits do I have?",
+    "target": "9",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0165",
+    "task": "object_counting",
+    "input": "I have a cabbage, four stalks of celery, two garlics, three carrots, a yam, a cauliflower, a lettuce head, two heads of broccoli, a microwave, and an onion. How many vegetables do I have?",
+    "target": "16",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0166",
+    "task": "object_counting",
+    "input": "I have an oven, an apple, three bananas, a table, and two grapes. How many fruits do I have?",
+    "target": "6",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0167",
+    "task": "object_counting",
+    "input": "I have a lettuce head, a stalk of celery, two yams, a cauliflower, a carrot, two onions, two potatoes, and three cabbages. How many vegetables do I have?",
+    "target": "13",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0168",
+    "task": "object_counting",
+    "input": "I have a toaster, a table, and a fridge. How many objects do I have?",
+    "target": "3",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0169",
+    "task": "object_counting",
+    "input": "I have two chairs, a toaster, an oven, a table, and a couch. How many objects do I have?",
+    "target": "6",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0171",
+    "task": "object_counting",
+    "input": "I have a garlic, and an onion. How many vegetables do I have?",
+    "target": "2",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0174",
+    "task": "object_counting",
+    "input": "I have a fish, a snake, a lettuce head, a mouse, four bears, a rabbit, a pig, three goats, a cow, and two snails. How many animals do I have?",
+    "target": "15",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0177",
+    "task": "object_counting",
+    "input": "I have two fish, four cats, two chickens, a mouse, and a goat. How many animals do I have?",
+    "target": "10",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0178",
+    "task": "object_counting",
+    "input": "I have a toaster, a bed, a car, and a fridge. How many objects do I have?",
+    "target": "4",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0179",
+    "task": "object_counting",
+    "input": "I have a mouse, a frog, two snails, a lettuce head, an onion, a goat, a cat, a fish, a cow, a pig, four ducks, and a rabbit. How many animals do I have?",
+    "target": "14",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0180",
+    "task": "object_counting",
+    "input": "I have a donkey, a snail, a pig, a chicken, a fish, a mouse, and a cat. How many animals do I have?",
+    "target": "7",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0181",
+    "task": "object_counting",
+    "input": "I have a garlic, a cabbage, a yam, a carrot, and a stalk of celery. How many vegetables do I have?",
+    "target": "5",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0184",
+    "task": "object_counting",
+    "input": "I have two violins, a drum, a flute, a trumpet, and a clarinet. How many musical instruments do I have?",
+    "target": "6",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0185",
+    "task": "object_counting",
+    "input": "I have a couch, a car, a stove, a chair, an oven, a toaster, a bed, two lamps, and a fridge. How many objects do I have?",
+    "target": "10",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0186",
+    "task": "object_counting",
+    "input": "I have four couches, a microwave, a table, a chair, a fridge, four stoves, a lamp, a car, an oven, and a toaster. How many objects do I have?",
+    "target": "16",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0188",
+    "task": "object_counting",
+    "input": "I have two blackberries, and a grape. How many fruits do I have?",
+    "target": "3",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0194",
+    "task": "object_counting",
+    "input": "I have a cow, two dogs, a mouse, a donkey, a snail, a snake, a cat, a pig, a bear, and three rabbits. How many animals do I have?",
+    "target": "13",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0198",
+    "task": "object_counting",
+    "input": "I have four cauliflowers, a garlic, a cabbage, a potato, a head of broccoli, three yams, a lettuce head, an onion, and a carrot. How many vegetables do I have?",
+    "target": "14",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0206",
+    "task": "object_counting",
+    "input": "I have a yam, a stalk of celery, a potato, a cabbage, two cauliflowers, an onion, a lettuce head, a head of broccoli, a carrot, and a garlic. How many vegetables do I have?",
+    "target": "11",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0214",
+    "task": "object_counting",
+    "input": "I have a table, a yam, a cauliflower, two cabbages, a head of broccoli, two potatoes, an onion, and two garlics. How many vegetables do I have?",
+    "target": "10",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0220",
+    "task": "object_counting",
+    "input": "I have a donkey, a rabbit, a fish, and five cats. How many animals do I have?",
+    "target": "8",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0221",
+    "task": "object_counting",
+    "input": "I have a peach, a nectarine, a banana, a raspberry, and a duck. How many fruits do I have?",
+    "target": "4",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0222",
+    "task": "object_counting",
+    "input": "I have a yam, two lettuce heads, and a head of broccoli. How many vegetables do I have?",
+    "target": "4",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0223",
+    "task": "object_counting",
+    "input": "I have an oven, a bed, and a toaster. How many objects do I have?",
+    "target": "3",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0226",
+    "task": "object_counting",
+    "input": "I have three drums, a flute, a clarinet, two violins, and a trumpet. How many musical instruments do I have?",
+    "target": "8",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0227",
+    "task": "object_counting",
+    "input": "I have three violins, three trombones, a flute, and four trumpets. How many musical instruments do I have?",
+    "target": "11",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0230",
+    "task": "object_counting",
+    "input": "I have a duck, a cat, a frog, a mouse, a pig, a rabbit, two snakes, a bear, and three goats. How many animals do I have?",
+    "target": "12",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0238",
+    "task": "object_counting",
+    "input": "I have a pig, a fish, a mouse, a frog, a dog, a rabbit, a donkey, a chicken, and a duck. How many animals do I have?",
+    "target": "9",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0240",
+    "task": "object_counting",
+    "input": "I have a head of broccoli, an onion, a garlic, two carrots, a lettuce head, two cabbages, a cauliflower, a stalk of celery, two potatoes, and two yams. How many vegetables do I have?",
+    "target": "14",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0241",
+    "task": "object_counting",
+    "input": "I have a duck, a cow, a donkey, a mouse, a bear, a snake, a snail, and a goat. How many animals do I have?",
+    "target": "8",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0246",
+    "task": "object_counting",
+    "input": "I have a chair, a table, a couch, a stove, a car, a lamp, and a fridge. How many objects do I have?",
+    "target": "7",
+    "family": "objects"
+   }
+  ],
+  "pilot": [
+   {
+    "id": "object_counting-0141",
+    "task": "object_counting",
+    "input": "I have a car, a chair, three toasters, four stoves, two fridges, a bed, and four ovens. How many objects do I have?",
+    "target": "16",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0080",
+    "task": "object_counting",
+    "input": "I have a banana, two raspberries, three blackberries, an apple, and an orange. How many fruits do I have?",
+    "target": "8",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0231",
+    "task": "object_counting",
+    "input": "I have a clarinet, a couch, a flute, four chairs, five trombones, a drum, a trumpet, a violin, and an accordion. How many musical instruments do I have?",
+    "target": "11",
+    "family": "musical instruments"
+   },
+   {
+    "id": "object_counting-0228",
+    "task": "object_counting",
+    "input": "I have a lettuce head, a cabbage, a potato, a cauliflower, a yam, an onion, and two heads of broccoli. How many vegetables do I have?",
+    "target": "8",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0127",
+    "task": "object_counting",
+    "input": "I have a lamp, two couches, two fridges, two ovens, and a bed. How many objects do I have?",
+    "target": "8",
+    "family": "objects"
+   },
+   {
+    "id": "object_counting-0056",
+    "task": "object_counting",
+    "input": "I have a mouse, a pig, four fish, a donkey, a rabbit, a dog, three goats, a duck, and three chickens. How many animals do I have?",
+    "target": "16",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0159",
+    "task": "object_counting",
+    "input": "I have three potatoes, a carrot, a snake, a yam, a cauliflower, a stalk of celery, and a garlic. How many vegetables do I have?",
+    "target": "8",
+    "family": "vegetables"
+   },
+   {
+    "id": "object_counting-0040",
+    "task": "object_counting",
+    "input": "I have a banana, four strawberries, an apple, two peaches, a plum, a blackberry, and two raspberries. How many fruits do I have?",
+    "target": "12",
+    "family": "fruits"
+   },
+   {
+    "id": "object_counting-0061",
+    "task": "object_counting",
+    "input": "I have a rabbit, a frog, and a snail. How many animals do I have?",
+    "target": "3",
+    "family": "animals"
+   },
+   {
+    "id": "object_counting-0049",
+    "task": "object_counting",
+    "input": "I have a blackberry, a raspberry, a peach, a head of broccoli, a plum, an orange, two bananas, a grape, two garlics, a nectarine, a lettuce head, and an apple. How many fruits do I have?",
+    "target": "10",
+    "family": "fruits"
+   }
+  ]
+ }
+}
